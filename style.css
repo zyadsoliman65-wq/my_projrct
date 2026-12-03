@@ -175,7 +175,7 @@ body {
 /* End Header */
 /* Start Landing Section */
 .landing {
-    background-image: url(image/landing.jpeg);
+    background-image: url(./image/landing.jpeg);
     background-size: cover;
     height: calc(100vh - 64px);
     position: relative;
@@ -572,3 +572,4 @@ a:focus-visible { outline: 2px solid var(--main-color); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
     .contact .info .social i { transition: none; }
 }
+
